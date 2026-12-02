@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "保标·医学会招采雷达"
+display_name_en: "Medical Society Procurement Radar"
+short_description: "筛选医学会会议、会务及学术服务采购"
+description: "检索医学会、医师协会及专科分会的学术会议、会务执行、会议系统、出版印刷、学术活动和日常服务采购，提取采购范围、项目阶段、金额口径与原文依据。"
+examples_zh:
+  - "查全国近30天医学会和专科分会的学术会议会务采购公告，先看首页并按会议执行、场地视听、注册系统和直播服务分类。"
+  - "筛选广东医学会会议服务、论文集印刷和学术活动执行采购，提取采购内容、服务期、预算口径、资格、截止时间和原文链接。"
+  - "分析这批医学学术会议项目，区分会务外包、会议软件、展台搭建、出版服务和赞助招商，标出真正采购需求及待核验项。"
+examples_en:
+  - "Find medical-society and specialty-chapter congress service tenders from the past 30 days, starting with the first page and grouping event production, AV, registration systems, and streaming."
+  - "Screen Guangdong medical-association procurements for meeting services, abstract-book printing, and academic events, extracting scope, term, budget basis, eligibility, deadlines, and source links."
+  - "Classify these medical-congress notices into event outsourcing, meeting software, booth construction, publishing, and sponsorship, and flag actual procurement needs and verification gaps."
+default_prompt: "使用 $medical-society-procurement-radar 检索医学会采购公告，默认近30天先看首页，区分会议采购与赞助招商，并提取服务范围、项目阶段、金额口径、截止节点及原文链接。"
+interface:
+  display_name: "保标·医学会招采雷达"
+  short_description: "筛选医学会会议、会务及学术服务采购"
+  default_prompt: "使用 $medical-society-procurement-radar 检索医学会采购公告，默认近30天先看首页，区分会议采购与赞助招商，并提取服务范围、项目阶段、金额口径、截止节点及原文链接。"
